@@ -1,0 +1,30 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ag-theme-quartz {
+  --ag-font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  --ag-font-size: 30px;
+  --ag-header-height: 44px;
+  --ag-header-background-color: #f5f7fa;
+  --ag-header-foreground-color: #1a2233;
+  --ag-row-hover-color: #eef4fc;
+  --ag-selected-row-background-color: #e8f1fb;
+  --ag-border-color: #e1e5eb;
+  --ag-odd-row-background-color: #fafbfc;
+  --ag-borders: solid 1px;
+  --ag-border-radius: 8px;
+}
